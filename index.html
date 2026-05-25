@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Nayla | Digital Marketing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">NAYLA</h2>
+    <div class="lang-switch">
+        <button class="lang-btn active" data-lang="id">🇮🇩 ID</button>
+        <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+    </div>
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="menu" id="menu">
+        <li><a href="#home" class="nav-link" id="navHome">Home</a></li>
+        <li><a href="#about" class="nav-link" id="navAbout">About</a></li>
+        <li><a href="#skill" class="nav-link" id="navSkills">Skills</a></li>
+        <li><a href="#project" class="nav-link" id="navProjects">Project</a></li>
+        <li><a href="#certificate" class="nav-link" id="navCertificates">Certificate</a></li>
+        <li><a href="#contact" class="nav-link" id="navContact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <div class="text-center">
+            <h5 class="fade-down" id="welcomeText">✨ WELCOME TO MY PORTFOLIO ✨</h5>
+            <h1 class="fade-up">Hi, I'm <span class="highlight">Nayla</span></h1>
+            <div class="typing-wrapper fade-up delay-1">
+                <span class="typing"></span>
+            </div>
+            <p class="fade-up delay-2" id="heroDesc">Saya memiliki minat di bidang administrasi, digital marketing, serta memiliki pemahaman dasar dalam teknologi web.</p>
+            <div class="hero-buttons fade-up delay-3">
+                <button id="contactBtn" class="btn-hero">Contact Me <i class="fas fa-arrow-right"></i></button>
+                <a href="naynay cv.pdf" target="_blank" class="btn-cv" id="downloadCvBtn">Download CV <i class="fas fa-download"></i></a>
+            </div>
+            <div class="social-hero fade-up delay-4">
+                <a href="https://www.instagram.com/_ylalaa31" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com/@allaaa31_" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://x.com/SMuhibah783" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/siti-nayla-muhibah-a8187237b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/sitinaylamuhibah" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span id="scrollText">Scroll Down</span>
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title" id="aboutTitle">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p id="aboutDesc1">Saya memiliki minat di bidang administrasi dan digital marketing. Saya tertarik dalam pengelolaan data, media sosial, dan pemasaran digital.</p>
+                <p id="aboutDesc2">Selain itu, saya juga memiliki pengalaman dalam mempelajari teknologi web seperti HTML, CSS, JavaScript, Laravel, Github, VSCode dan PHP. Kemampuan ini membantu saya dalam memahami sistem digital dan mendukung pekerjaan berbasis teknologi.</p>
+                <div class="about-info">
+                    <div class="info-item"><i class="fas fa-envelope"></i><span>naylasmkn1ciomas@gmail.com</span></div>
+                    <div class="info-item"><i class="fas fa-phone"></i><span>+62 858-5378-4113</span></div>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i><span id="countryText">Indonesia</span></div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="img-wrapper"><img src="ayay.jpeg" alt="Nayla"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILL SECTION -->
+<section id="skill" class="skill">
+    <div class="container">
+        <h2 class="section-title fade-up" id="skillsTitle">My Skills</h2>
+        <p class="sub fade-up" id="skillsSub">Kemampuan yang saya miliki</p>
+        <div class="skill-tabs fade-up">
+            <button class="tab-btn active" data-tab="admin" id="tabAdminBtn">📂 Administrasi</button>
+            <button class="tab-btn" data-tab="dev" id="tabDevBtn">💻 Development</button>
+            <button class="tab-btn" data-tab="design" id="tabDesignBtn">🎨 Design</button>
+        </div>
+        <div class="skill-content active" id="admin">
+            <div class="skill-grid">
+                <div class="skill-card"><img src="https://img.icons8.com/color/48/microsoft-excel-2019.png"><p>Excel</p></div>
+                <div class="skill-card"><img src="https://img.icons8.com/color/48/microsoft-word-2019.png"><p>Word</p></div>
+                <div class="skill-card"><img src="https://img.icons8.com/color/48/microsoft-powerpoint-2019.png"><p>PowerPoint</p></div>
+                <div class="skill-card"><img src="https://img.icons8.com/color/48/google-docs.png"><p>Google Docs</p></div>
+            </div>
+        </div>
+        <div class="skill-content" id="dev">
+            <div class="skill-grid">
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"><p>HTML</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"><p>CSS</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"><p>JavaScript</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"><p>GitHub</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"><p>Laravel</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"><p>PHP</p></div>
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"><p>VS Code</p></div>
+            </div>
+        </div>
+        <div class="skill-content" id="design">
+            <div class="skill-grid">
+                <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"><p>Figma</p></div>
+                <div class="skill-card"><img src="https://img.icons8.com/color/48/canva.png"><p>Canva</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT SECTION -->
+<section id="project" class="project">
+    <div class="container">
+        <h2 class="section-title" id="projectsTitle">My Portfolio</h2>
+        <p class="sub" id="projectsSub">Beberapa project yang pernah saya buat</p>
+        <div class="cards">
+            <a href="https://sitinaylamuhibah.github.io/NoteFlow/" target="_blank" class="card-link">
+                <div class="card">
+                    <img src="NoteFlow.jpeg" alt="NoteFlow">
+                    <div class="card-content">
+                        <h4>📝 Website NoteFlow</h4>
+                        <p id="projectNoteDesc">NoteFlow adalah website pencatatan dan tempat berbagi cerita sederhana yang memungkinkan pengguna menulis aktivitas, pengalaman, maupun cerita sehari-hari dengan tampilan yang mudah digunakan.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://projectmakanan31.netlify.app/" target="_blank" class="card-link">
+                <div class="card">
+                    <img src="pedas.jpeg" alt="Project">
+                    <div class="card-content">
+                        <h4>PedasManis</h4>
+                        <p id="projectFoodDesc">Nikmati sensasi pedas dan segar dari menu best seller seperti Ayam Geprek Sambal Naga dan Es Kopi Susu. Pakai kode PEDASMANIS20 (min. beli 2 item). Dijamin bikin nagih!</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATE SECTION -->
+<section id="certificate" class="certificate">
+    <div class="container">
+        <h2 class="section-title" id="certTitle">Sertifikat</h2>
+        <p class="sub" id="certSub">Sertifikat yang saya miliki</p>
+        <div class="cert-cards">
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1i_f5qkCTaimii71E5p8Ign2pN9jUp4EN/view?usp=drive_link" target="_blank"><img src="introduction to financial literacy.jpeg"></a><div class="cert-content"><h4 id="cert1">Introduction To Financial Literacy</h4></div></div>
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1ourQ07Im_2kHw5HNOx_FTxRlUx3_qibk/view?usp=drive_link" target="_blank"><img src="membuat front-end web untuk pemula.jpeg"></a><div class="cert-content"><h4 id="cert2">Membuat Front-End Web Untuk Pemula</h4></div></div>
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1H4NC98eOu6rqCHfg7w-vtuN2GZd4xTDN/view?usp=drive_link" target="_blank"><img src="Belajar Dasar Pemrograman JavaScript.jpeg"></a><div class="cert-content"><h4 id="cert3">Belajar Dasar Pemrograman JavaScript</h4></div></div>
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1VQbxoOO_t_xht82_omz2piKaR2TAaq1H/view?usp=drive_link" target="_blank"><img src="Pengenalan ke Logika Pemrograman .jpeg"></a><div class="cert-content"><h4 id="cert4">Pengenalan ke Logika Pemrograman</h4></div></div>
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1Y17Kg-TM1n1iKMMLUFGImBs4c3f3I3eo/view?usp=drive_link" target="_blank"><img src="Belajar Dasar Git dengan GitHub.jpeg"></a><div class="cert-content"><h4 id="cert5">Belajar Dasar Git dengan GitHub</h4></div></div>
+            <div class="cert-card"><a href="https://drive.google.com/file/d/1V0_wbD-Xl0s71hlt_frY7zWa_sQ93mi9/view?usp=drive_link" target="_blank"><img src="Dasar Pemrograman untuk Menjadi Pengembang Software.jpeg"></a><div class="cert-content"><h4 id="cert6">Dasar Pemrograman untuk Menjadi Pengembang Software</h4></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title" id="contactTitle">Contact Me</h2>
+        <p class="sub" id="contactSub">Silakan hubungi saya</p>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 id="getInTouch">Get in Touch</h3>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:naylasmkn1ciomas@gmail.com">naylasmkn1ciomas@gmail.com</a></p>
+                <p><i class="fa-solid fa-phone"></i> <a href="https://wa.me/6285853784113" target="_blank">+62 858-5378-4113</a></p>
+                <p><i class="fa-solid fa-location-dot"></i> <span id="countryContact">Indonesia</span></p>
+            </div>
+            <div class="contact-box">
+                <form id="contactForm">
+                    <input type="text" name="nama" id="inputName" placeholder="Nama kamu" required>
+                    <input type="email" name="email" id="inputEmail" placeholder="Email kamu" required>
+                    <textarea name="pesan" id="inputMessage" placeholder="Pesan kamu" rows="4" required></textarea>
+                    <div class="contact-buttons">
+                        <button type="button" id="sendWA" class="btn-wa"><i class="fab fa-whatsapp"></i> <span id="btnWaText">Kirim ke WhatsApp</span></button>
+                        <button type="button" id="sendEmailBtn" class="btn-email"><i class="fas fa-envelope"></i> <span id="btnEmailText">Kirim ke Email</span></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2025 Nayla. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
